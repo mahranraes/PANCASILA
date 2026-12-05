@@ -1,0 +1,20 @@
+{
+ "name": "Pendidikan Pancasila SMP",
+ "short_name": "Pancasila SMP",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#9c0b19",
+ "theme_color": "#9c0b19",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
